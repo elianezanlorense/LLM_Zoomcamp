@@ -1,0 +1,3 @@
+pip install uv
+uv add gitsource requests minisearch python-frontmatter python-dotenv google-genai
+uv run jupyter notebook

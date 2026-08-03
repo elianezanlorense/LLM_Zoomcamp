@@ -1,0 +1,8 @@
+.venv
+.env
+.txt
+faq.db*
+*.db
+*.db-shm
+*.db-wal
+.env
