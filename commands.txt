@@ -1,3 +1,9 @@
 pip install uv
 uv add gitsource requests minisearch python-frontmatter python-dotenv google-genai
+uv tool install dirdotenv # not necessary load env again
 uv run jupyter notebook
+
+to print apli key 
+os.getenv("GEMINI_API_KEY")
+
+- version print(google.genai.__version__)

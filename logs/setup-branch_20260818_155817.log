@@ -1,0 +1,186 @@
+[2026-08-18 15:58:17] [INFO] Iniciando configuração do projeto.
+[2026-08-18 15:58:17] [INFO] Projeto: /Users/eli/LLM_Zoomcamp
+[2026-08-18 15:58:17] [INFO] Log: /Users/eli/LLM_Zoomcamp/logs/setup-branch_20260818_155817.log
+[2026-08-18 15:58:17] [INFO] git status --short
+ D "uv run jupyter notebook"
+ D uv.lock
+?? logs/
+?? set-up.sh
+[2026-08-18 15:58:17] [INFO] git fetch origin
+[2026-08-18 15:58:18] [INFO] git switch main
+Already on 'main'
+D	uv run jupyter notebook
+D	uv.lock
+Your branch is up to date with 'origin/main'.
+[2026-08-18 15:58:18] [INFO] git pull --ff-only origin main
+From https://github.com/elianezanlorense/LLM_Zoomcamp
+ * branch            main       -> FETCH_HEAD
+Already up to date.
+[2026-08-18 15:58:18] [INFO] Criando branch 'test' a partir da main.
+[2026-08-18 15:58:18] [INFO] git switch -c test
+Switched to a new branch 'test'
+[2026-08-18 15:58:18] [INFO] Branch atual: test
+[2026-08-18 15:58:18] [INFO] Alias já existe: alias st='git status'
+[2026-08-18 15:58:18] [INFO] Alias já existe: alias sw='git switch'
+[2026-08-18 15:58:18] [INFO] Alias já existe: alias br='git branch'
+[2026-08-18 15:58:18] [INFO] Alias já existe: alias co='git checkout'
+[2026-08-18 15:58:18] [INFO] Alias já existe: alias cm='git commit'
+[2026-08-18 15:58:18] [INFO] Alias já existe: alias ps='git push'
+[2026-08-18 15:58:18] [INFO] Alias já existe: alias pl='git pull'
+[2026-08-18 15:58:18] [INFO] Alias já existe: alias ga='git add'
+[2026-08-18 15:58:18] [INFO] Alias já existe: alias lg='git log --oneline --graph --decorate --all'
+[2026-08-18 15:58:19] [INFO] uv já está instalado: uv 0.12.5 (210d1f678 2026-08-14 aarch64-apple-darwin)
+[2026-08-18 15:58:19] [INFO] pyproject.toml já existe; uv init não será executado.
+[2026-08-18 15:58:19] [INFO] uv sync
+Using CPython 3.12.14
+Creating virtual environment at: .venv
+Resolved 136 packages in 2.41s
+Downloading pygments (1.2MiB)
+Downloading llvmlite (38.6MiB)
+Downloading widgetsnbextension (2.1MiB)
+Downloading openai (1.6MiB)
+Downloading numba (2.6MiB)
+ Downloaded pygments
+ Downloaded openai
+ Downloaded widgetsnbextension
+ Downloaded numba
+ Downloaded llvmlite
+Prepared 23 packages in 11.62s
+Installed 132 packages in 5.69s
+ + annotated-types==0.8.0
+ + anyio==4.14.2
+ + appnope==0.1.4
+ + argon2-cffi==25.1.0
+ + argon2-cffi-bindings==25.1.0
+ + arrow==1.4.0
+ + asttokens==3.0.2
+ + async-lru==2.3.0
+ + attrs==26.1.0
+ + babel==2.18.0
+ + beautifulsoup4==4.15.0
+ + bleach==6.4.0
+ + certifi==2026.7.22
+ + cffi==2.1.1
+ + charset-normalizer==3.5.1
+ + comm==0.2.3
+ + cryptography==50.0.0
+ + debugpy==1.8.21
+ + defusedxml==0.7.1
+ + distro==1.9.0
+ + executing==2.2.1
+ + fastjsonschema==2.22.2
+ + fqdn==1.5.1
+ + gitsource==0.0.5
+ + google-auth==2.56.3
+ + google-genai==2.18.1
+ + h11==0.16.0
+ + httpcore==1.0.9
+ + httpcore2==2.12.0
+ + httpx==0.28.1
+ + httpx2==2.12.0
+ + idna==3.19
+ + ipykernel==7.3.0
+ + ipython==9.16.1
+ + ipython-pygments-lexers==1.1.1
+ + ipywidgets==8.1.9
+ + isoduration==20.11.0
+ + jedi==0.20.0
+ + jinja2==3.1.6
+ + jiter==0.16.0
+ + joblib==1.5.3
+ + json5==0.15.0
+ + jsonpointer==3.1.1
+ + jsonschema==4.26.0
+ + jsonschema-specifications==2025.9.1
+ + jupyter==1.1.1
+ + jupyter-builder==1.2.2
+ + jupyter-client==8.9.1
+ + jupyter-console==6.6.3
+ + jupyter-core==5.9.1
+ + jupyter-events==0.12.1
+ + jupyter-lsp==2.3.1
+ + jupyter-server==2.20.0
+ + jupyter-server-terminals==0.5.4
+ + jupyterlab==4.6.3
+ + jupyterlab-pygments==0.3.0
+ + jupyterlab-server==2.28.0
+ + jupyterlab-widgets==3.0.17
+ + lark==1.3.1
+ + llvmlite==0.49.0
+ + markupsafe==3.0.3
+ + matplotlib-inline==0.2.2
+ + minisearch==1.0.1
+ + minsearch==0.2.0
+ + mistune==3.3.4
+ + narwhals==2.24.0
+ + nbclient==0.11.0
+ + nbconvert==7.17.1
+ + nbformat==5.11.1
+ + nest-asyncio2==1.7.2
+ + notebook==7.6.2
+ + notebook-shim==0.2.4
+ + numba==0.67.0
+ + numpy==2.5.2
+ + openai==3.2.0
+ + packaging==26.3
+ + pandas==3.0.5
+ + pandocfilters==1.5.1
+ + parso==0.8.7
+ + pexpect==4.9.0
+ + platformdirs==4.11.3
+ + prometheus-client==0.26.0
+ + prompt-toolkit==3.0.53
+ + psutil==7.2.2
+ + ptyprocess==0.7.0
+ + pure-eval==0.2.3
+ + pyasn1==0.6.4
+ + pyasn1-modules==0.4.2
+ + pycparser==3.0
+ + pydantic==2.13.4
+ + pydantic-core==2.46.4
+ + pygments==2.21.0
+ + python-dateutil==2.9.0.post0
+ + python-dotenv==1.2.3
+ + python-frontmatter==1.3.0
+ + python-json-logger==4.2.0
+ + pyyaml==6.0.3
+ + pyzmq==27.1.0
+ + referencing==0.37.0
+ + requests==2.34.2
+ + rfc3339-validator==0.1.4
+ + rfc3986-validator==0.1.1
+ + rfc3987-syntax==1.1.0
+ + rpds-py==2026.6.3
+ + scikit-learn==1.9.0
+ + scipy==1.18.0
+ + send2trash==2.1.0
+ + six==1.17.0
+ + sniffio==1.3.1
+ + soupsieve==2.9.2
+ + sqlitesearch==0.3.0
+ + stack-data==0.6.3
+ + stemlite==0.1.0
+ + tenacity==9.1.4
+ + terminado==0.18.1
+ + threadpoolctl==3.6.0
+ + tinycss2==1.5.1
+ + tornado==6.5.8
+ + tqdm==4.70.0
+ + traitlets==5.16.1
+ + truststore==0.10.4
+ + typing-extensions==4.16.0
+ + typing-inspection==0.4.4
+ + tzdata==2026.3
+ + uri-template==1.3.0
+ + urllib3==2.7.0
+ + wcwidth==0.8.2
+ + webcolors==25.10.0
+ + webencodings==0.6.1
+ + websocket-client==1.9.0
+ + websockets==16.1.1
+ + widgetsnbextension==4.0.16
+[2026-08-18 15:58:38] [INFO] Aliases configurados em /Users/eli/.zshrc.
+[2026-08-18 15:58:38] [INFO] Branch pronta: test
+[2026-08-18 15:58:38] [INFO] Ambiente virtual criado/sincronizado.
+[2026-08-18 15:58:38] [INFO] Depois do script, execute: source "/Users/eli/.zshrc"
+[2026-08-18 15:58:38] [INFO] Para ativar o ambiente, execute: source "/Users/eli/LLM_Zoomcamp/.venv/bin/activate"
