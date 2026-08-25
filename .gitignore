@@ -6,4 +6,5 @@ faq.db*
 *.db-shm
 *.db-wal
 .env
-.png
+*.png
+images
